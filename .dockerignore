@@ -1,0 +1,15 @@
+.git
+.gitignore
+
+servers/fastapi/tmp
+servers/fastapi/debug
+servers/fastapi/.venv
+
+servers/nextjs/node_modules
+servers/nextjs/.next
+
+servers/angular/node_modules
+servers/angular/dist
+servers/angular/.angular
+
+container.db

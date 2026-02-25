@@ -1,0 +1,509 @@
+docker : time="2026-02-16T22
+:21:28+02:00" level=warning 
+msg="The \"CAN_CHANGE_KEYS\"
+ variable is not set. Defaul
+ting to a blank string."
+At line:1 char:1
++ docker compose build produ
+ction 2>&1 | Out-File -FileP
+ath build_error ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (time=  
+  "2026-02-1... blank str   
+ ing.":String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_API_KEY\" variab
+le is not set. Defaulting to
+ a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_MODEL\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_URL\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_URL\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_API_KEY\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"PEXELS_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"EXTENDED_REASONING\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"TOOL_CALLS\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_THINKING\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"WEB_GROUNDING\" variable i
+s not set. Defaulting to a b
+lank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_ANONYMOUS_TRACKING
+\" variable is not set. Defa
+ulting to a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_URL\" variable is 
+not set. Defaulting to a bla
+nk string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_WORKFLOW\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CAN_CHANGE_KEYS\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_API_KEY\" variab
+le is not set. Defaulting to
+ a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_MODEL\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_URL\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_URL\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_API_KEY\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"PEXELS_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"EXTENDED_REASONING\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"TOOL_CALLS\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_THINKING\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"WEB_GROUNDING\" variable i
+s not set. Defaulting to a b
+lank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_ANONYMOUS_TRACKING
+\" variable is not set. Defa
+ulting to a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_URL\" variable is 
+not set. Defaulting to a bla
+nk string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_WORKFLOW\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CAN_CHANGE_KEYS\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_API_KEY\" variab
+le is not set. Defaulting to
+ a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_MODEL\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_URL\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_URL\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_API_KEY\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"PEXELS_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"EXTENDED_REASONING\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"TOOL_CALLS\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_THINKING\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"WEB_GROUNDING\" variable i
+s not set. Defaulting to a b
+lank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_ANONYMOUS_TRACKING
+\" variable is not set. Defa
+ulting to a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_URL\" variable is 
+not set. Defaulting to a bla
+nk string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_WORKFLOW\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CAN_CHANGE_KEYS\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_API_KEY\" variab
+le is not set. Defaulting to
+ a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_MODEL\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_URL\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_URL\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_LLM_API_KEY\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CUSTOM_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"PEXELS_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"EXTENDED_REASONING\" varia
+ble is not set. Defaulting t
+o a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"TOOL_CALLS\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_THINKING\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"WEB_GROUNDING\" variable i
+s not set. Defaulting to a b
+lank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"DISABLE_ANONYMOUS_TRACKING
+\" variable is not set. Defa
+ulting to a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_URL\" variable is 
+not set. Defaulting to a bla
+nk string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"COMFYUI_WORKFLOW\" variabl
+e is not set. Defaulting to 
+a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"CAN_CHANGE_KEYS\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_API_KEY\" variable 
+is not set. Defaulting to a 
+blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"GOOGLE_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_API_KEY\" variab
+le is not set. Defaulting to
+ a blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"ANTHROPIC_MODEL\" variable
+ is not set. Defaulting to a
+ blank string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_URL\" variable is n
+ot set. Defaulting to a blan
+k string."
+time="2026-02-16T22:21:28+02
+:00" level=warning msg="The 
+\"OLLAMA_MODEL\" variable is
+ not set. Defaulting to a bl
+ank string."
+Compose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [production internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.42kB done
+#1 DONE 0.0s
+
+#2 [production internal] load metadata for docker.io/library/python:3.11-slim-bookworm
+#2 DONE 0.8s
+
+#3 [production internal] load .dockerignore
+#3 transferring context: 276B done
+#3 DONE 0.0s
+
+#4 [production  1/16] FROM docker.io/library/python:3.11-slim-bookworm@sha256:04cd27899595a99dfe77709d96f08876bf2ee99139ee2f0fe9ac948005034e5b
+#4 resolve docker.io/library/python:3.11-slim-bookworm@sha256:04cd27899595a99dfe77709d96f08876bf2ee99139ee2f0fe9ac948005034e5b 0.0s done
+#4 DONE 0.1s
+
+#5 [production internal] load build context
+#5 transferring context: 189.21kB 0.2s done
+#5 DONE 0.2s
+
+#6 [production  5/16] RUN pip install aiohttp aiomysql aiosqlite asyncpg fastapi[standard]     pathvalidate pdfplumber chromadb sqlmodel     anthropic google-genai openai fastmcp dirtyjson
+#6 CACHED
+
+#7 [production  8/16] COPY servers/nextjs/package.json servers/nextjs/package-lock.json ./
+#7 CACHED
+
+#8 [production  2/16] RUN apt-get update && apt-get install -y     nginx     curl     libreoffice     fontconfig     chromium
+#8 CACHED
+
+#9 [production  3/16] RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - &&     apt-get install -y nodejs
+#9 CACHED
+
+#10 [production  6/16] RUN pip install docling --extra-index-url https://download.pytorch.org/whl/cpu
+#10 CACHED
+
+#11 [production  9/16] RUN npm install
+#11 CACHED
+
+#12 [production  7/16] WORKDIR /app/servers/nextjs
+#12 CACHED
+
+#13 [production 10/16] COPY servers/nextjs/ /app/servers/nextjs/
+#13 CACHED
+
+#14 [production  4/16] WORKDIR /app
+#14 CACHED
+
+#15 [production 11/16] WORKDIR /app/servers/nextjs
+#15 CACHED
+
+#16 [production 12/16] RUN npm run build
+#16 0.442 
+#16 0.442 > presenton@0.1.0 build
+#16 0.442 > next build
+#16 0.442 
+#16 1.021   ??? Next.js 14.2.31
+#16 1.022 
+#16 1.110    Creating an optimized production build ...
+#16 11.35 Browserslist: caniuse-lite is outdated. Please run:
+#16 11.35   npx update-browserslist-db@latest
+#16 11.35   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+#16 42.28 Browserslist: caniuse-lite is outdated. Please run:
+#16 42.28   npx update-browserslist-db@latest
+#16 42.28   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+#16 48.20  ??? Compiled successfully
+#16 48.20    Linting and checking validity of types ...
+#16 62.64 Failed to compile.
+#16 62.64 
+#16 62.64 ./app/(presentation-generator)/template-preview/[slug]/hooks/useTemplateLayoutsAutoSave.ts:4:29
+#16 62.64 Type error: Cannot find module '@/constants' or its corresponding type declarations.
+#16 62.64 
+#16 62.64 [0m [90m 2 |[39m[0m
+#16 62.64 [0m [90m 3 |[39m [36mimport[39m { useEffect[33m,[39m useRef[33m,[39m useCallback[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+#16 62.64 [0m[31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m { [33mFASTAPI_URL[39m } [36mfrom[39m [32m'@/constants'[39m[33m;[39m[0m
+#16 62.64 [0m [90m   |[39m                             [31m[1m^[22m[39m[0m
+#16 62.64 [0m [90m 5 |[39m [36mimport[39m { getHeader } [36mfrom[39m [32m'@/app/(presentation-generator)/services/api/header'[39m[33m;[39m[0m
+#16 62.64 [0m [90m 6 |[39m [36mimport[39m { [33mApiResponseHandler[39m } [36mfrom[39m [32m'@/app/(presentation-generator)/services/api/api-error-handler'[39m[33m;[39m[0m
+#16 62.64 [0m [90m 7 |[39m [36mimport[39m { [33mProcessedSlide[39m } [36mfrom[39m [32m'@/app/custom-template/types'[39m[33m;[39m[0m
+#16 62.72 Next.js build worker exited with code: 1 and signal: null
+#16 ERROR: process "/bin/sh -c npm run build" did not complete successfully: exit code: 1
+------
+ > [production 12/16] RUN npm run build:
+62.64 Type error: Cannot find module '@/constants' or its corresponding type declarations.
+62.64 
+62.64 [0m [90m 2 |[39m[0m
+62.64 [0m [90m 3 |[39m [36mimport[39m { useEffect[33m,[39m useRef[33m,[39m useCallback[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+62.64 [0m[31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m { [33mFASTAPI_URL[39m } [36mfrom[39m [32m'@/constants'[39m[33m;[39m[0m
+62.64 [0m [90m   |[39m                             [31m[1m^[22m[39m[0m
+62.64 [0m [90m 5 |[39m [36mimport[39m { getHeader } [36mfrom[39m [32m'@/app/(presentation-generator)/services/api/header'[39m[33m;[39m[0m
+62.64 [0m [90m 6 |[39m [36mimport[39m { [33mApiResponseHandler[39m } [36mfrom[39m [32m'@/app/(presentation-generator)/services/api/api-error-handler'[39m[33m;[39m[0m
+62.64 [0m [90m 7 |[39m [36mimport[39m { [33mProcessedSlide[39m } [36mfrom[39m [32m'@/app/custom-template/types'[39m[33m;[39m[0m
+62.72 Next.js build worker exited with code: 1 and signal: null
+------
+failed to solve: process "/b
+in/sh -c npm run build" did 
+not complete successfully: e
+xit code: 1

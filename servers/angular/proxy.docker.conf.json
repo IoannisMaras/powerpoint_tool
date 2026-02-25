@@ -1,0 +1,17 @@
+{
+    "/api/v1": {
+        "target": "http://development:80",
+        "secure": false,
+        "changeOrigin": true
+    },
+    "/app_data": {
+        "target": "http://development:80",
+        "secure": false,
+        "changeOrigin": true
+    },
+    "/api/": {
+        "target": "http://development:80",
+        "secure": false,
+        "changeOrigin": true
+    }
+}

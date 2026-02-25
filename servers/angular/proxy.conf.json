@@ -1,0 +1,17 @@
+{
+    "/api/v1": {
+        "target": "http://localhost:8000",
+        "secure": false,
+        "changeOrigin": true
+    },
+    "/app_data": {
+        "target": "http://localhost:8000",
+        "secure": false,
+        "changeOrigin": true
+    },
+    "/static": {
+        "target": "http://localhost:8000",
+        "secure": false,
+        "changeOrigin": true
+    }
+}
